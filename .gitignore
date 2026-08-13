@@ -1,0 +1,173 @@
+# ============================================================
+# RobotArmAI - .gitignore
+# ============================================================
+
+#############################
+# Python
+#############################
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+
+#############################
+# Virtual Environment
+#############################
+.venv/
+venv/
+env/
+ENV/
+
+#############################
+# VS Code
+#############################
+.vscode/
+.history/
+
+#############################
+# JetBrains IDE
+#############################
+.idea/
+*.iml
+
+#############################
+# Operating System
+#############################
+.DS_Store
+Thumbs.db
+desktop.ini
+
+#############################
+# Python Build
+#############################
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+#############################
+# Logs
+#############################
+AI/logs/*.log
+AI/logs/*.txt
+*.log
+
+#############################
+# Temporary Files
+#############################
+*.tmp
+*.temp
+*.bak
+*.swp
+
+#############################
+# Jupyter
+#############################
+.ipynb_checkpoints/
+
+#############################
+# Pytest
+#############################
+.pytest_cache/
+.coverage
+htmlcov/
+
+#############################
+# Mypy
+#############################
+.mypy_cache/
+
+#############################
+# Ruff / Black
+#############################
+.ruff_cache/
+
+#############################
+# YOLO Training Outputs
+#############################
+runs/
+outputs/
+results/
+predictions/
+
+#############################
+# Dataset Cache
+#############################
+AI/datasets/train/cache/
+AI/datasets/valid/cache/
+AI/datasets/test/cache/
+AI/datasets/**/*.cache
+
+#############################
+# Model Checkpoints
+#############################
+AI/models/*.onnx
+AI/models/*.engine
+AI/models/*.torchscript
+AI/models/*.tflite
+
+#############################
+# Camera Calibration
+#############################
+AI/camera/calibration_images/
+AI/camera/*.npz
+
+#############################
+# Generated Images/Videos
+#############################
+*.avi
+*.mp4
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+*.png
+!ESP32/RobotArmESP32/data/*.png
+
+#############################
+# ESP32 Build Files
+#############################
+ESP32/RobotArmESP32/build/
+ESP32/RobotArmESP32/.pio/
+ESP32/RobotArmESP32/.vscode/
+
+#############################
+# Arduino Temporary Files
+#############################
+*.elf
+*.hex
+*.bin
+*.map
+
+#############################
+# Secrets
+#############################
+.env
+.env.*
+secret.py
+apikey.txt
+wifi.txt
+
+#############################
+# Serial Monitor Logs
+#############################
+serial.log
+monitor.log
+
+#############################
+# Backup Files
+#############################
+*.old
+*.orig
+*.backup
+
+#############################
+# Keep Important Files
+#############################
+!README.md
+!requirements.txt
+!.gitignore
+!LICENSE
